@@ -1,0 +1,5 @@
+package me.kurisu.passableleaves.network.packet;
+
+import net.minecraft.util.math.BlockPos;
+
+public record SoundC2SPacket(BlockPos blockPos, float intensity) {}

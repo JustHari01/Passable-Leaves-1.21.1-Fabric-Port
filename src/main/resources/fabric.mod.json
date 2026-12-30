@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "passableleaves",
+  "version": "${version}",
+  "name": "Passable Leaves (UNOFFICIAL)",
+  "description": "You want to run through leaves? With this mod its possible. It even let you run on them when having the right enchantment!",
+  "authors": [
+    "Kurisu"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Passable-Leaves-1.21.1-Fabric-Port",
+    "homepage": "https://modrinth.com/mod/passable-leaves"
+  },
+  "license": "MIT",
+  "icon": "assets/passableleaves/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "me.kurisu.passableleaves.client.PassableleavesClient"
+    ],
+    "main": [
+      "me.kurisu.passableleaves.PassableLeaves"
+    ]
+  },
+  "mixins": [
+    "passableleaves.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "fabric-api": "*",
+    "owo": ">=0.12.15",
+    "java": ">=21"
+  },
+  "custom": {
+    "loom:injected_interfaces": {
+      "net/minecraft/entity/player/PlayerEntity": [
+        "me/kurisu/passableleaves/access/PlayerEntityAccess"
+      ],
+      "net/minecraft/entity/Entity": [
+        "me/kurisu/passableleaves/access/EntityAccess"
+      ],
+      "net/minecraft/entity/projectile/ProjectileEntity": [
+        "me/kurisu/passableleaves/access/ProjectileEntityAccess"
+      ],
+      "net/minecraft/client/render/GameRenderer": [
+        "me/kurisu/passableleaves/access/GameRendererAccess"
+      ],
+      "net/minecraft/block/AbstractBlock": [
+        "me/kurisu/passableleaves/access/AbstractBlockStateAccess"
+      ]
+    }
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}

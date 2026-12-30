@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.kurisu.passableleaves.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractBlockStateMixin",
+    "EntityMixin",
+    "LandPathNodeMakerMixin",
+    "PersistenProjectileMixin",
+    "PlayerEntityMixin",
+    "ProjectileEntityMixin"
+  ],
+  "client": [
+    "AbstractClientPlayerEntityMixin",
+    "EntityRendererMixin",
+    "GameRendererMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
